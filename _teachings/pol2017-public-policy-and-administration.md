@@ -10,4 +10,4 @@ course_id: POL2017
 
 ## Course Overview
 
-I taught the a lecture in the course POL2017, Specialization in Political Science: Public Policy and Administration. 
+I taught the a lecture in the course POL2017, Specialization in Political Science: Public Policy and Administration.
